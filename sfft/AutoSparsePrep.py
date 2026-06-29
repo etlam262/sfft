@@ -210,6 +210,9 @@ class Auto_SparsePrep:
         FLUX_MGSr = np.array(AstSEx_MGSr['FLUX_AUTO'])
         FLUX_MGSs = np.array(AstSEx_MGSs['FLUX_AUTO'])
 
+        # AstSEx_MGSr.write(self.FITS_REF.replace('.fits', '.AstSEx_MGSr.fits'), overwrite=True)
+        # AstSEx_MGSs.write(self.FITS_SCI.replace('.fits', '.AstSEx_MGSs.fits'), overwrite=True)
+
         MAGD_MGS = MAG_MGSs - MAG_MGSr
         MAG_OFFSET0 = np.median(MAGD_MGS)
 
